@@ -1,4 +1,4 @@
-# closeflow-studio.github.io
+# theclosingnote.github.io
 
 Static site for **CloseFlow Studio** — free finance calculators, Excel templates and finance
 guides for month-end close, financial modeling, lease accounting and hospitality reporting.
@@ -23,18 +23,19 @@ scripts and no webfonts. `.nojekyll` is present so GitHub Pages serves the `_ast
 
 ## Deploying
 
-Published as a GitHub Pages **user site** from the `main` branch, root folder, of this
-repository (owner `Closeflow-Studio`, repository `closeflow-studio.github.io`).
+Published as a GitHub Pages **user site** at https://theclosingnote.github.io/ from the `main`
+branch, root folder, of this repository (owner `TheClosingNote`, repository
+`theclosingnote.github.io`).
 
 Content is generated from the `finance-portal-v1/` Astro project in the
-`Closeflow-Studio/Closeflow-Studio` repository:
+`TheClosingNote/Closeflow-Studio` repository:
 
 ```bash
 cd finance-portal-v1
 pnpm install --frozen-lockfile
-SITE_URL=https://closeflow-studio.github.io pnpm verify   # test + check + build + verify-build
+SITE_URL=https://theclosingnote.github.io pnpm verify   # test + check + build + verify-build
 ```
 
 Then copy everything inside `dist/` (including `.nojekyll`) over this repository's root,
-commit and push to `main`. GitHub Pages rebuilds automatically; `gh api repos/Closeflow-Studio/closeflow-studio.github.io/pages`
+commit and push to `main`. GitHub Pages rebuilds automatically; `gh api repos/TheClosingNote/theclosingnote.github.io/pages`
 reports `status: built` when the new build is live.
