@@ -378,11 +378,11 @@ h2.plain { font-family: var(--serif); font-size: 1.4rem; margin: 0 0 14px; lette
   body { font-size: 16px; }
   .hero { padding: 58px 0 52px; }
   section { padding: 52px 0; }
-  .site-nav { gap: 12px; }
-  .site-nav a:not(.btn) { display: none; }
-  .header-inner { min-height: 62px; gap: 12px; }
+  .header-inner { min-height: 62px; gap: 8px; flex-wrap: wrap; padding-bottom: 10px; }
   .brand img { height: 26px; }
-  .site-nav .btn { padding: 9px 13px; font-size: .66rem; }
+  .site-nav { width: 100%; margin-left: 0; gap: 18px; }
+  .site-nav a { font-size: .7rem; }
+  .site-nav .btn { display: none; }
   .identity-strip { font-size: .56rem; letter-spacing: .18em; }
   .guide-card { grid-template-columns: 1fr; gap: 6px; padding: 18px 2px; }
   .guide-meta { order: 3; }
