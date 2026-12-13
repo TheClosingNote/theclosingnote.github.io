@@ -7,10 +7,10 @@
   <meta name="description" content="ASC 842 vs IFRS 16 compared: lease liability and ROU asset, the P&amp;L pattern of each, the US GAAP bridge, and a 48-month Excel schedule that ties out.">
   <link rel="canonical" href="https://closeflow-studio.github.io/guides/asc-842-ifrs-16-lease-accounting-us-gaap-bridge.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="author" content="CloseFlow Studio">
-  <meta name="theme-color" content="#0f1e36">
+  <meta name="author" content="The Closing Note.">
+  <meta name="theme-color" content="#F8F4EA">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="CloseFlow Studio">
+  <meta property="og:site_name" content="The Closing Note.">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="ASC 842 vs IFRS 16: Lease Accounting &amp; the GAAP Bridge">
   <meta property="og:description" content="ASC 842 vs IFRS 16 compared: lease liability and ROU asset, the P&amp;L pattern of each, the US GAAP bridge, and a 48-month Excel schedule that ties out.">
@@ -27,16 +27,19 @@
   <meta property="article:section" content="Lease accounting">
   <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/css/site.css?v=7">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ASC 842 vs IFRS 16: one lease schedule, two accounting worlds", "description": "ASC 842 vs IFRS 16 compared: lease liability and ROU asset, the P&amp;L pattern of each, the US GAAP bridge, and a 48-month Excel schedule that ties out.", "inLanguage": "en", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "CloseFlow Studio", "url": "https://closeflow-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "CloseFlow Studio", "url": "https://closeflow-studio.github.io/", "logo": {"@type": "ImageObject", "url": "https://closeflow-studio.github.io/assets/img/logo-512.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://closeflow-studio.github.io/guides/asc-842-ifrs-16-lease-accounting-us-gaap-bridge.html"}, "image": "https://closeflow-studio.github.io/assets/img/og-asc842-ifrs16.png", "about": {"@type": "Thing", "name": "Lease accounting"}, "keywords": "ASC 842 IFRS 16 difference, lease accounting Excel schedule, ROU asset calculation, lease liability present value, US GAAP IFRS bridge"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://closeflow-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://closeflow-studio.github.io/finance-resources/"}, {"@type": "ListItem", "position": 3, "name": "ASC 842 vs IFRS 16: one lease schedule, two accounting worlds", "item": "https://closeflow-studio.github.io/guides/asc-842-ifrs-16-lease-accounting-us-gaap-bridge.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which discount rate do I use?", "acceptedAnswer": {"@type": "Answer", "text": "Use the rate implicit in the lease when it can be determined; otherwise use the lessee's incremental borrowing rate at commencement — the rate for a collateralised borrowing over a similar term in a similar economic environment. In practice most lessees use an IBR, and the number moves the liability materially, so document how it was set and apply it consistently, including on remeasurement."}}, {"@type": "Question", "name": "Do short leases still go on the balance sheet?", "acceptedAnswer": {"@type": "Answer", "text": "ASC 842 allows a practical expedient to keep leases of 12 months or less off the balance sheet and expense them straight-line. IFRS 16 exempts short-term leases (12 months or less) and low-value assets, but the low-value exemption is judged on the asset when new, not on its materiality to the financial statements, and it cannot be applied by class in the way many teams assume."}}, {"@type": "Question", "name": "Why is operating lease expense straight-line under US GAAP but not under IFRS?", "acceptedAnswer": {"@type": "Answer", "text": "A US GAAP operating lease produces a single straight-line lease cost in the income statement, with the ROU asset amortisation and interest effectively netted. IFRS 16 has one lessee model: every lease is a finance-style pattern — interest on the liability plus depreciation of the ROU asset — so total expense is front-loaded even though cash rent is level."}}, {"@type": "Question", "name": "How does the difference show up in a consolidation?", "acceptedAnswer": {"@type": "Answer", "text": "The group consolidates under one framework. If local books are IFRS and the parent reports US GAAP (or the reverse), the lease is a reconciling item: ROU asset, lease liability, current versus non-current split, retained earnings and the deferred tax effect all differ. Build the bridge at the lease level, with one row per lease and one column per difference, so each line is auditable."}}]}]}</script>
+  <link rel="stylesheet" href="../assets/css/site.css?v=8">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ASC 842 vs IFRS 16: one lease schedule, two accounting worlds", "description": "ASC 842 vs IFRS 16 compared: lease liability and ROU asset, the P&amp;L pattern of each, the US GAAP bridge, and a 48-month Excel schedule that ties out.", "inLanguage": "en", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "The Closing Note.", "url": "https://closeflow-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "The Closing Note.", "url": "https://closeflow-studio.github.io/", "logo": {"@type": "ImageObject", "url": "https://closeflow-studio.github.io/assets/img/logo-512.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://closeflow-studio.github.io/guides/asc-842-ifrs-16-lease-accounting-us-gaap-bridge.html"}, "image": "https://closeflow-studio.github.io/assets/img/og-asc842-ifrs16.png", "about": {"@type": "Thing", "name": "Lease accounting"}, "keywords": "ASC 842 IFRS 16 difference, lease accounting Excel schedule, ROU asset calculation, lease liability present value, US GAAP IFRS bridge"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://closeflow-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://closeflow-studio.github.io/finance-resources/"}, {"@type": "ListItem", "position": 3, "name": "ASC 842 vs IFRS 16: one lease schedule, two accounting worlds", "item": "https://closeflow-studio.github.io/guides/asc-842-ifrs-16-lease-accounting-us-gaap-bridge.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which discount rate do I use?", "acceptedAnswer": {"@type": "Answer", "text": "Use the rate implicit in the lease when it can be determined; otherwise use the lessee's incremental borrowing rate at commencement — the rate for a collateralised borrowing over a similar term in a similar economic environment. In practice most lessees use an IBR, and the number moves the liability materially, so document how it was set and apply it consistently, including on remeasurement."}}, {"@type": "Question", "name": "Do short leases still go on the balance sheet?", "acceptedAnswer": {"@type": "Answer", "text": "ASC 842 allows a practical expedient to keep leases of 12 months or less off the balance sheet and expense them straight-line. IFRS 16 exempts short-term leases (12 months or less) and low-value assets, but the low-value exemption is judged on the asset when new, not on its materiality to the financial statements, and it cannot be applied by class in the way many teams assume."}}, {"@type": "Question", "name": "Why is operating lease expense straight-line under US GAAP but not under IFRS?", "acceptedAnswer": {"@type": "Answer", "text": "A US GAAP operating lease produces a single straight-line lease cost in the income statement, with the ROU asset amortisation and interest effectively netted. IFRS 16 has one lessee model: every lease is a finance-style pattern — interest on the liability plus depreciation of the ROU asset — so total expense is front-loaded even though cash rent is level."}}, {"@type": "Question", "name": "How does the difference show up in a consolidation?", "acceptedAnswer": {"@type": "Answer", "text": "The group consolidates under one framework. If local books are IFRS and the parent reports US GAAP (or the reverse), the lease is a reconciling item: ROU asset, lease liability, current versus non-current split, retained earnings and the deferred tax effect all differ. Build the bridge at the lease level, with one row per lease and one column per difference, so each line is auditable."}}]}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
+    <div class="wrap identity-strip">
+      <span>Accounting stories &amp; financial tools</span>
+      <span>Finance portal <b>·</b> Est. 2026</span>
+    </div>
     <div class="wrap header-inner">
-      <a class="brand" href="/">
-        <img src="../assets/img/logo-128.png" alt="CloseFlow Studio logo" width="30" height="30">
-        <span>CloseFlow <em>Studio</em></span>
+      <a class="brand" href="/" aria-label="The Closing Note. home">
+        <img src="../assets/img/TCN_Masthead.svg" alt="The Closing Note." width="542" height="68">
       </a>
       <nav class="site-nav" aria-label="Main">
         <a href="/premium-templates/">Templates</a>
@@ -56,7 +59,7 @@
           <h1>ASC 842 vs IFRS 16: one lease schedule, two accounting worlds</h1>
           <p class="dek">Both standards put leases on the balance sheet. They part company on the income statement — and that difference is where consolidation packs break.</p>
           <div class="article-meta">
-            <span><strong>CloseFlow Studio</strong> · built by a licensed US CPA</span>
+            <span><strong>The Closing Note.</strong> · built by a licensed US CPA</span>
             <span>13 min read</span>
             <span>Updated 6 December 2026</span>
           </div>
@@ -208,11 +211,11 @@ Month 1, ASC 842 operating lease:
         <div class="author-box">
           <img src="../assets/img/logo-128.png" alt="" width="46" height="46">
           <div>
-            <strong>CloseFlow Studio</strong>
+            <strong>The Closing Note.</strong>
             <p>Written by a licensed US CPA who maintains lease, deferred tax and multi-entity reporting packs. The Global HQ toolkit referenced here carries a 10-lease, 48-month ASC 842 / IFRS 16 schedule with 12 automated tie-outs.</p>
           </div>
         </div>
-        <p class="disclaimer">This guide is educational and does not constitute audit, tax, legal or investment advice. ASC 842 is issued by the FASB and IFRS 16 by the IASB; CloseFlow Studio is not affiliated with either body. Apply the standards as adopted in your jurisdiction and confirm treatment with your auditor.</p>
+        <p class="disclaimer">This guide is educational and does not constitute audit, tax, legal or investment advice. ASC 842 is issued by the FASB and IFRS 16 by the IASB; The Closing Note. is not affiliated with either body. Apply the standards as adopted in your jurisdiction and confirm treatment with your auditor.</p>
 
   <div class="next-reads">
     <h2>Keep reading</h2>
@@ -246,11 +249,10 @@ Month 1, ASC 842 operating lease:
       <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <img src="../assets/img/logo-128.png" alt="" width="28" height="28">
-            CloseFlow Studio
+            The Closing Note<span class="dot">.</span>
           </div>
           <p style="margin:0 0 10px">Excel workbooks for month-end close, financial modeling, lease accounting and hospitality finance. Zero macros, tie-outs included, built by a licensed US CPA.</p>
-          <p style="margin:0;font-size:.82rem;color:#8b9ab1">Independent publisher. No trackers, no cookies, no analytics on this site.</p>
+          <p style="margin:0;font-size:.82rem;color:var(--muted)">Independent publisher. No trackers, no cookies, no analytics on this site.</p>
         </div>
         <div>
           <h3>Templates</h3>
@@ -287,8 +289,8 @@ Month 1, ASC 842 operating lease:
         </div>
       </div>
       <div class="footer-legal">
-        <p>© 2026 CloseFlow Studio. All rights reserved. Templates are licensed to one legal entity and one facility (personal finance templates: one household) per purchase; resale and redistribution are not permitted.</p>
-        <p>CloseFlow Studio is an independent publisher and is not affiliated with, endorsed by, or certified by FASB, the IFRS Foundation, HFTP, USALI, Microsoft or any hotel brand. USALI-aligned structures and industry-standard metrics are used descriptively. Nothing here is audit, tax, legal or investment advice; sample data is fictional.</p>
+        <p>© 2026 The Closing Note. All rights reserved. Templates are licensed to one legal entity and one facility (personal finance templates: one household) per purchase; resale and redistribution are not permitted.</p>
+        <p>The Closing Note. is an independent publisher and is not affiliated with, endorsed by, or certified by FASB, the IFRS Foundation, HFTP, USALI, Microsoft or any hotel brand. USALI-aligned structures and industry-standard metrics are used descriptively. Nothing here is audit, tax, legal or investment advice; sample data is fictional.</p>
         <p>Excel is a trademark of Microsoft Corporation. Google Sheets is a trademark of Google LLC.</p>
       </div>
     </div>

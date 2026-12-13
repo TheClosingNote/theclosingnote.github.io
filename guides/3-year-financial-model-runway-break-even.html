@@ -7,10 +7,10 @@
   <meta name="description" content="Build a 3-year financial model in Excel that balances: driver-based revenue, fully loaded hiring, runway and break-even, and a scenario switch that holds.">
   <link rel="canonical" href="https://closeflow-studio.github.io/guides/3-year-financial-model-runway-break-even.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta name="author" content="CloseFlow Studio">
-  <meta name="theme-color" content="#0f1e36">
+  <meta name="author" content="The Closing Note.">
+  <meta name="theme-color" content="#F8F4EA">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="CloseFlow Studio">
+  <meta property="og:site_name" content="The Closing Note.">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="3-Year Financial Model in Excel: Runway &amp; Break-Even">
   <meta property="og:description" content="Build a 3-year financial model in Excel that balances: driver-based revenue, fully loaded hiring, runway and break-even, and a scenario switch that holds.">
@@ -27,16 +27,19 @@
   <meta property="article:section" content="Modeling">
   <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="../assets/css/site.css?v=7">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "3-year financial model in Excel: runway, break-even and the scenario switch", "description": "Build a 3-year financial model in Excel that balances: driver-based revenue, fully loaded hiring, runway and break-even, and a scenario switch that holds.", "inLanguage": "en", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "CloseFlow Studio", "url": "https://closeflow-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "CloseFlow Studio", "url": "https://closeflow-studio.github.io/", "logo": {"@type": "ImageObject", "url": "https://closeflow-studio.github.io/assets/img/logo-512.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://closeflow-studio.github.io/guides/3-year-financial-model-runway-break-even.html"}, "image": "https://closeflow-studio.github.io/assets/img/og-3-year-model.png", "about": {"@type": "Thing", "name": "Modeling"}, "keywords": "3 year financial model Excel, runway calculation, break-even analysis, financial model template, scenario analysis Excel"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://closeflow-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://closeflow-studio.github.io/finance-resources/"}, {"@type": "ListItem", "position": 3, "name": "3-year financial model in Excel: runway, break-even and the scenario switch", "item": "https://closeflow-studio.github.io/guides/3-year-financial-model-runway-break-even.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Runway: should it use net burn or gross burn?", "acceptedAnswer": {"@type": "Answer", "text": "Use net burn — cash out minus cash in — for a business with revenue, because gross burn overstates urgency and leads to cutting before it is needed. For a pre-revenue company the two are nearly the same. Either way, state the definition on the sheet, and show runway in months from a fixed start date so two versions of the model can be compared."}}, {"@type": "Question", "name": "What counts as break-even?", "acceptedAnswer": {"@type": "Answer", "text": "Pick one and label it: (a) contribution break-even, where gross profit covers fixed cash costs; (b) EBITDA break-even, where operating profit before interest, tax, depreciation and amortisation reaches zero; (c) cash break-even, where operating cash flow is zero after working capital and capex. The month differs between them, often by a quarter or more, and quoting the wrong one is how a model loses credibility in a diligence call."}}, {"@type": "Question", "name": "How do I switch scenarios without breaking formulas?", "acceptedAnswer": {"@type": "Answer", "text": "Keep every scenario's assumptions on one assumptions sheet in blocks, give each block a scenario name, and use INDEX/MATCH against a single toggle cell to pull the active values into the working sheets. Never duplicate the model per scenario and never hardcode a value over a formula — a hardcoded cell is how a model silently stops being a model."}}, {"@type": "Question", "name": "Why does my balance sheet not balance?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always one of four things: retained earnings not linked to the P&amp;L, working capital captured in the cash flow but not in the balance sheet, capex and depreciation on different schedules, or a debt draw recorded as income. Build the check cell on day one — assets minus liabilities minus equity — and refuse to trust any output until it reads 0.00 in every month and every scenario."}}]}]}</script>
+  <link rel="stylesheet" href="../assets/css/site.css?v=8">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "3-year financial model in Excel: runway, break-even and the scenario switch", "description": "Build a 3-year financial model in Excel that balances: driver-based revenue, fully loaded hiring, runway and break-even, and a scenario switch that holds.", "inLanguage": "en", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "The Closing Note.", "url": "https://closeflow-studio.github.io/"}, "publisher": {"@type": "Organization", "name": "The Closing Note.", "url": "https://closeflow-studio.github.io/", "logo": {"@type": "ImageObject", "url": "https://closeflow-studio.github.io/assets/img/logo-512.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://closeflow-studio.github.io/guides/3-year-financial-model-runway-break-even.html"}, "image": "https://closeflow-studio.github.io/assets/img/og-3-year-model.png", "about": {"@type": "Thing", "name": "Modeling"}, "keywords": "3 year financial model Excel, runway calculation, break-even analysis, financial model template, scenario analysis Excel"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://closeflow-studio.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://closeflow-studio.github.io/finance-resources/"}, {"@type": "ListItem", "position": 3, "name": "3-year financial model in Excel: runway, break-even and the scenario switch", "item": "https://closeflow-studio.github.io/guides/3-year-financial-model-runway-break-even.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Runway: should it use net burn or gross burn?", "acceptedAnswer": {"@type": "Answer", "text": "Use net burn — cash out minus cash in — for a business with revenue, because gross burn overstates urgency and leads to cutting before it is needed. For a pre-revenue company the two are nearly the same. Either way, state the definition on the sheet, and show runway in months from a fixed start date so two versions of the model can be compared."}}, {"@type": "Question", "name": "What counts as break-even?", "acceptedAnswer": {"@type": "Answer", "text": "Pick one and label it: (a) contribution break-even, where gross profit covers fixed cash costs; (b) EBITDA break-even, where operating profit before interest, tax, depreciation and amortisation reaches zero; (c) cash break-even, where operating cash flow is zero after working capital and capex. The month differs between them, often by a quarter or more, and quoting the wrong one is how a model loses credibility in a diligence call."}}, {"@type": "Question", "name": "How do I switch scenarios without breaking formulas?", "acceptedAnswer": {"@type": "Answer", "text": "Keep every scenario's assumptions on one assumptions sheet in blocks, give each block a scenario name, and use INDEX/MATCH against a single toggle cell to pull the active values into the working sheets. Never duplicate the model per scenario and never hardcode a value over a formula — a hardcoded cell is how a model silently stops being a model."}}, {"@type": "Question", "name": "Why does my balance sheet not balance?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always one of four things: retained earnings not linked to the P&amp;L, working capital captured in the cash flow but not in the balance sheet, capex and depreciation on different schedules, or a debt draw recorded as income. Build the check cell on day one — assets minus liabilities minus equity — and refuse to trust any output until it reads 0.00 in every month and every scenario."}}]}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
+    <div class="wrap identity-strip">
+      <span>Accounting stories &amp; financial tools</span>
+      <span>Finance portal <b>·</b> Est. 2026</span>
+    </div>
     <div class="wrap header-inner">
-      <a class="brand" href="/">
-        <img src="../assets/img/logo-128.png" alt="CloseFlow Studio logo" width="30" height="30">
-        <span>CloseFlow <em>Studio</em></span>
+      <a class="brand" href="/" aria-label="The Closing Note. home">
+        <img src="../assets/img/TCN_Masthead.svg" alt="The Closing Note." width="542" height="68">
       </a>
       <nav class="site-nav" aria-label="Main">
         <a href="/premium-templates/">Templates</a>
@@ -56,7 +59,7 @@
           <h1>3-year financial model in Excel: runway, break-even and the scenario switch</h1>
           <p class="dek">Most three-year models fail on arithmetic, not ambition. Here is the structure that keeps the balance sheet at zero and makes Base, Bull and Bear a single toggle.</p>
           <div class="article-meta">
-            <span><strong>CloseFlow Studio</strong> · built by a licensed US CPA</span>
+            <span><strong>The Closing Note.</strong> · built by a licensed US CPA</span>
             <span>12 min read</span>
             <span>Updated 6 December 2026</span>
           </div>
@@ -234,7 +237,7 @@ Price      = INDEX(PriceBlock, 1, LookupColumn)</span>
         <div class="author-box">
           <img src="../assets/img/logo-128.png" alt="" width="46" height="46">
           <div>
-            <strong>CloseFlow Studio</strong>
+            <strong>The Closing Note.</strong>
             <p>Written by a licensed US CPA who builds and reviews financial models, close packs and reporting files. The 3-year model referenced here ships with a filled sample and a blank workbook, with the balance-sheet check live.</p>
           </div>
         </div>
@@ -272,11 +275,10 @@ Price      = INDEX(PriceBlock, 1, LookupColumn)</span>
       <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <img src="../assets/img/logo-128.png" alt="" width="28" height="28">
-            CloseFlow Studio
+            The Closing Note<span class="dot">.</span>
           </div>
           <p style="margin:0 0 10px">Excel workbooks for month-end close, financial modeling, lease accounting and hospitality finance. Zero macros, tie-outs included, built by a licensed US CPA.</p>
-          <p style="margin:0;font-size:.82rem;color:#8b9ab1">Independent publisher. No trackers, no cookies, no analytics on this site.</p>
+          <p style="margin:0;font-size:.82rem;color:var(--muted)">Independent publisher. No trackers, no cookies, no analytics on this site.</p>
         </div>
         <div>
           <h3>Templates</h3>
@@ -313,8 +315,8 @@ Price      = INDEX(PriceBlock, 1, LookupColumn)</span>
         </div>
       </div>
       <div class="footer-legal">
-        <p>© 2026 CloseFlow Studio. All rights reserved. Templates are licensed to one legal entity and one facility (personal finance templates: one household) per purchase; resale and redistribution are not permitted.</p>
-        <p>CloseFlow Studio is an independent publisher and is not affiliated with, endorsed by, or certified by FASB, the IFRS Foundation, HFTP, USALI, Microsoft or any hotel brand. USALI-aligned structures and industry-standard metrics are used descriptively. Nothing here is audit, tax, legal or investment advice; sample data is fictional.</p>
+        <p>© 2026 The Closing Note. All rights reserved. Templates are licensed to one legal entity and one facility (personal finance templates: one household) per purchase; resale and redistribution are not permitted.</p>
+        <p>The Closing Note. is an independent publisher and is not affiliated with, endorsed by, or certified by FASB, the IFRS Foundation, HFTP, USALI, Microsoft or any hotel brand. USALI-aligned structures and industry-standard metrics are used descriptively. Nothing here is audit, tax, legal or investment advice; sample data is fictional.</p>
         <p>Excel is a trademark of Microsoft Corporation. Google Sheets is a trademark of Google LLC.</p>
       </div>
     </div>
