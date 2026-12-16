@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>3-Year Financial Model in Excel: Runway &amp; Break-Even</title>
-  <meta name="description" content="Build a 3-year financial model in Excel that balances: driver-based revenue, fully loaded hiring, runway and break-even, and a scenario switch that holds.">
+  <title>3-Year Financial Model in Excel with Scenario Analysis</title>
+  <meta name="description" content="Build revenue from operating drivers, time new hires and compare scenarios. Check cash runway, break-even sales and the balance sheet.">
   <link rel="canonical" href="https://theclosingnote.github.io/guides/3-year-financial-model-runway-break-even.html">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="author" content="The Closing Note.">
@@ -12,15 +12,15 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="The Closing Note.">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="3-Year Financial Model in Excel: Runway &amp; Break-Even">
-  <meta property="og:description" content="Build a 3-year financial model in Excel that balances: driver-based revenue, fully loaded hiring, runway and break-even, and a scenario switch that holds.">
+  <meta property="og:title" content="3-Year Financial Model in Excel with Scenario Analysis">
+  <meta property="og:description" content="Build revenue from operating drivers, time new hires and compare scenarios. Check cash runway, break-even sales and the balance sheet.">
   <meta property="og:url" content="https://theclosingnote.github.io/guides/3-year-financial-model-runway-break-even.html">
   <meta property="og:image" content="https://theclosingnote.github.io/assets/img/og-3-year-model.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="3-Year Financial Model in Excel: Runway &amp; Break-Even">
-  <meta name="twitter:description" content="Build a 3-year financial model in Excel that balances: driver-based revenue, fully loaded hiring, runway and break-even, and a scenario switch that holds.">
+  <meta name="twitter:title" content="3-Year Financial Model in Excel with Scenario Analysis">
+  <meta name="twitter:description" content="Build revenue from operating drivers, time new hires and compare scenarios. Check cash runway, break-even sales and the balance sheet.">
   <meta name="twitter:image" content="https://theclosingnote.github.io/assets/img/og-3-year-model.png">
   <meta property="article:published_time" content="2026-12-06T00:00:00+09:00">
   <meta property="article:modified_time" content="2026-12-06T00:00:00+09:00">
@@ -28,7 +28,7 @@
   <link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../assets/css/site.css?v=8">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "3-year financial model in Excel: runway, break-even and the scenario switch", "description": "Build a 3-year financial model in Excel that balances: driver-based revenue, fully loaded hiring, runway and break-even, and a scenario switch that holds.", "inLanguage": "en", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "The Closing Note.", "url": "https://theclosingnote.github.io/"}, "publisher": {"@type": "Organization", "name": "The Closing Note.", "url": "https://theclosingnote.github.io/", "logo": {"@type": "ImageObject", "url": "https://theclosingnote.github.io/assets/img/logo-512.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://theclosingnote.github.io/guides/3-year-financial-model-runway-break-even.html"}, "image": "https://theclosingnote.github.io/assets/img/og-3-year-model.png", "about": {"@type": "Thing", "name": "Modeling"}, "keywords": "3 year financial model Excel, runway calculation, break-even analysis, financial model template, scenario analysis Excel"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theclosingnote.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://theclosingnote.github.io/finance-resources/"}, {"@type": "ListItem", "position": 3, "name": "3-year financial model in Excel: runway, break-even and the scenario switch", "item": "https://theclosingnote.github.io/guides/3-year-financial-model-runway-break-even.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Runway: should it use net burn or gross burn?", "acceptedAnswer": {"@type": "Answer", "text": "Use net burn — cash out minus cash in — for a business with revenue, because gross burn overstates urgency and leads to cutting before it is needed. For a pre-revenue company the two are nearly the same. Either way, state the definition on the sheet, and show runway in months from a fixed start date so two versions of the model can be compared."}}, {"@type": "Question", "name": "What counts as break-even?", "acceptedAnswer": {"@type": "Answer", "text": "Pick one and label it: (a) contribution break-even, where gross profit covers fixed cash costs; (b) EBITDA break-even, where operating profit before interest, tax, depreciation and amortisation reaches zero; (c) cash break-even, where operating cash flow is zero after working capital and capex. The month differs between them, often by a quarter or more, and quoting the wrong one is how a model loses credibility in a diligence call."}}, {"@type": "Question", "name": "How do I switch scenarios without breaking formulas?", "acceptedAnswer": {"@type": "Answer", "text": "Keep every scenario's assumptions on one assumptions sheet in blocks, give each block a scenario name, and use INDEX/MATCH against a single toggle cell to pull the active values into the working sheets. Never duplicate the model per scenario and never hardcode a value over a formula — a hardcoded cell is how a model silently stops being a model."}}, {"@type": "Question", "name": "Why does my balance sheet not balance?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always one of four things: retained earnings not linked to the P&amp;L, working capital captured in the cash flow but not in the balance sheet, capex and depreciation on different schedules, or a debt draw recorded as income. Build the check cell on day one — assets minus liabilities minus equity — and refuse to trust any output until it reads 0.00 in every month and every scenario."}}]}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Build a 3-Year Excel Model for Runway and Break-Even", "description": "Build revenue from operating drivers, time new hires and compare scenarios. Check cash runway, break-even sales and the balance sheet.", "inLanguage": "en", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "The Closing Note.", "url": "https://theclosingnote.github.io/"}, "publisher": {"@type": "Organization", "name": "The Closing Note.", "url": "https://theclosingnote.github.io/", "logo": {"@type": "ImageObject", "url": "https://theclosingnote.github.io/assets/img/logo-512.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://theclosingnote.github.io/guides/3-year-financial-model-runway-break-even.html"}, "image": "https://theclosingnote.github.io/assets/img/og-3-year-model.png", "about": {"@type": "Thing", "name": "Modeling"}, "keywords": "3 year financial model Excel, runway calculation, break-even analysis, financial model template, scenario analysis Excel"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theclosingnote.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://theclosingnote.github.io/finance-resources/"}, {"@type": "ListItem", "position": 3, "name": "3-year financial model in Excel: runway, break-even and the scenario switch", "item": "https://theclosingnote.github.io/guides/3-year-financial-model-runway-break-even.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Runway: should it use net burn or gross burn?", "acceptedAnswer": {"@type": "Answer", "text": "Use net burn — cash out minus cash in — for a business with revenue, because gross burn overstates urgency and leads to cutting before it is needed. For a pre-revenue company the two are nearly the same. Either way, state the definition on the sheet, and show runway in months from a fixed start date so two versions of the model can be compared."}}, {"@type": "Question", "name": "What counts as break-even?", "acceptedAnswer": {"@type": "Answer", "text": "Pick one and label it: (a) contribution break-even, where gross profit covers fixed cash costs; (b) EBITDA break-even, where operating profit before interest, tax, depreciation and amortisation reaches zero; (c) cash break-even, where operating cash flow is zero after working capital and capex. The month differs between them, often by a quarter or more, and quoting the wrong one is how a model loses credibility in a diligence call."}}, {"@type": "Question", "name": "How do I switch scenarios without breaking formulas?", "acceptedAnswer": {"@type": "Answer", "text": "Keep every scenario's assumptions on one assumptions sheet in blocks, give each block a scenario name, and use INDEX/MATCH against a single toggle cell to pull the active values into the working sheets. Never duplicate the model per scenario and never hardcode a value over a formula — a hardcoded cell is how a model silently stops being a model."}}, {"@type": "Question", "name": "Why does my balance sheet not balance?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always one of four things: retained earnings not linked to the P&amp;L, working capital captured in the cash flow but not in the balance sheet, capex and depreciation on different schedules, or a debt draw recorded as income. Build the check cell on day one — assets minus liabilities minus equity — and refuse to trust any output until it reads 0.00 in every month and every scenario."}}]}]}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -56,7 +56,7 @@
           <nav class="breadcrumb" aria-label="Breadcrumb">
             <a href="/">Home</a><span>/</span><a href="/finance-resources/">Guides</a><span>/</span>Modeling
           </nav>
-          <h1>3-year financial model in Excel: runway, break-even and the scenario switch</h1>
+          <h1>Build a 3-Year Excel Model for Runway and Break-Even</h1>
           <p class="dek">Most three-year models fail on arithmetic, not ambition. Here is the structure that keeps the balance sheet at zero and makes Base, Bull and Bear a single toggle.</p>
           <div class="article-meta">
             <span><strong>The Closing Note.</strong> · built by a licensed US CPA</span>
@@ -133,6 +133,8 @@ Runway (months)= closing cash at start ÷ average net burn of the last 3 months<
         <p>Three things are worth being pedantic about. First, runway from a fixed date, not "from today", so two versions of the model can be compared. Second, net burn, not gross burn, for any business with revenue — gross burn overstates urgency and starts cuts that did not need to happen. Third, cash, not EBITDA: a company can have positive EBITDA and negative cash for a year if receivables grow faster than payables.</p>
         <p>Also model the financing events explicitly — a round, a drawdown, a grant — as their own rows with their own month. A runway number that silently assumes money arrives is the most expensive kind of optimism.</p>
 
+        <p><a href="/cash-runway-calculator/">Check your monthly cash runway</a> at a constant burn rate, then compare it with the month your model runs out of cash.</p>
+
         <h2>Break-even: say which one you mean</h2>
         <p>Three different break-evens are routinely confused in the same conversation, and they arrive months apart.</p>
         <div class="table-scroll">
@@ -160,6 +162,8 @@ Runway (months)= closing cash at start ÷ average net burn of the last 3 months<
 </div>
 <p class="note">Need more than one workbook? <a href="https://closeflowstudio.gumroad.com/l/all-access-bundle?utm_source=landing&amp;utm_medium=site&amp;utm_campaign=next_step_allaccess" rel="noopener">All-Access: all seven for $129</a> (they are $243 separately).</p>
 
+        <p>For a single product, <a href="/break-even-calculator/">calculate break-even units</a> before changing the price in your model.</p>
+
         <h2>The scenario switch that does not break anything</h2>
         <p>Three scenarios, one model. Duplicating the workbook per scenario is how versions of the truth multiply; hardcoding a value over a formula is how a model quietly stops being a model. Instead, put each scenario's assumptions in a labelled block and pull the active block with a single toggle.</p>
         <span class="formula">Setup!C3            = scenario toggle: "Base" | "Bull" | "Bear"
@@ -170,6 +174,8 @@ Churn (m)  = INDEX(ChurnBlock, 1, LookupColumn)
 Price      = INDEX(PriceBlock, 1, LookupColumn)</span>
         <p>Give the toggle a data-validation list so it cannot be mistyped, colour the active scenario cells, and add a line on the dashboard that prints the scenario name in plain text. A printed pack that does not say which scenario it shows is a liability.</p>
         <p>Then build the switch test into the file: change the toggle to Bear, and the balance sheet check must still read 0.00 in every month. If it does not, the scenario block is missing a driver that another sheet depends on — a bug worth finding before an investor finds it.</p>
+
+        <p>To explore these scenarios in Excel, <a href="/premium-templates/#model">see the 3-year model workbook</a>.</p>
 
         <h2>The balance sheet that has to read 0.00</h2>
         <p>One cell, on its own row, visible on the dashboard: assets minus liabilities minus equity. It must be zero in every month of every scenario. When it is not, the cause is almost always one of five things:</p>
