@@ -18,8 +18,9 @@ guides for month-end close, financial modeling, lease accounting and hospitality
 - `sitemap.xml`, `robots.txt`, `404.html`, `googlec145b558d3303b60.html` (Search Console
   verification), `assets/` (stylesheet, OG images, logo, favicons).
 
-All calculator logic runs in the browser; there are no cookies, no analytics, no third-party
-scripts and no webfonts. `.nojekyll` is present so GitHub Pages serves the `_astro/` assets.
+All calculator logic runs in the browser; there are no cookies, no advertising trackers and no
+webfonts. Cookieless page-view and funnel analytics are collected by Umami Cloud, scoped to
+`theclosingnote.github.io` with `data-domains`. `.nojekyll` is present so GitHub Pages serves the `_astro/` assets.
 
 ## Deploying
 
