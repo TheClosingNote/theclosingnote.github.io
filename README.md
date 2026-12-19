@@ -11,8 +11,8 @@ guides for month-end close, financial modeling, lease accounting and hospitality
   (`utm_campaign=next_step_<key>`). The All-Access bundle
   leads as the best-value card; the month-end close and global HQ cards carry click-to-play
   walkthrough posters that load nothing from YouTube until the visitor presses play.
-- `/finance-resources/` — the five long-form guides.
-- `/guides/` — five published guides, kept at their original URLs with Article + BreadcrumbList
+- `/finance-resources/` — the six long-form guides.
+- `/guides/` — six published guides, kept at their original URLs with Article + BreadcrumbList
   + FAQPage JSON-LD.
 - `/privacy.html` — permanent redirect to `/privacy-policy/` (the old published URL).
 - `sitemap.xml`, `robots.txt`, `404.html`, `googlec145b558d3303b60.html` (Search Console
