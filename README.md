@@ -1,6 +1,6 @@
 # theclosingnote.github.io
 
-Static site for **CloseFlow Studio** — free finance calculators, Excel templates and finance
+Static site for **The Closing Note.** — free finance calculators, Excel templates and finance
 guides for month-end close, financial modeling, lease accounting and hospitality reporting.
 
 - `/` — brand hub: three browser-based calculators (cash runway, break-even, budget variance),
