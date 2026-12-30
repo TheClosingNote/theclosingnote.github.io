@@ -30,6 +30,7 @@
   <link rel="stylesheet" href="../assets/css/site.css?v=8">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Build a 3-Year Excel Model for Runway and Break-Even", "description": "Build revenue from operating drivers, time new hires and compare scenarios. Check cash runway, break-even sales and the balance sheet.", "inLanguage": "en", "datePublished": "2026-12-06", "dateModified": "2026-12-06", "author": {"@type": "Organization", "name": "The Closing Note.", "url": "https://theclosingnote.github.io/"}, "publisher": {"@type": "Organization", "name": "The Closing Note.", "url": "https://theclosingnote.github.io/", "logo": {"@type": "ImageObject", "url": "https://theclosingnote.github.io/assets/img/logo-512.png"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://theclosingnote.github.io/guides/3-year-financial-model-runway-break-even.html"}, "image": "https://theclosingnote.github.io/assets/img/og-3-year-model.png", "about": {"@type": "Thing", "name": "Modeling"}, "keywords": "3 year financial model Excel, runway calculation, break-even analysis, financial model template, scenario analysis Excel"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://theclosingnote.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://theclosingnote.github.io/finance-resources/"}, {"@type": "ListItem", "position": 3, "name": "3-year financial model in Excel: runway, break-even and the scenario switch", "item": "https://theclosingnote.github.io/guides/3-year-financial-model-runway-break-even.html"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Runway: should it use net burn or gross burn?", "acceptedAnswer": {"@type": "Answer", "text": "Use net burn — cash out minus cash in — for a business with revenue, because gross burn overstates urgency and leads to cutting before it is needed. For a pre-revenue company the two are nearly the same. Either way, state the definition on the sheet, and show runway in months from a fixed start date so two versions of the model can be compared."}}, {"@type": "Question", "name": "What counts as break-even?", "acceptedAnswer": {"@type": "Answer", "text": "Pick one and label it: (a) contribution break-even, where gross profit covers fixed cash costs; (b) EBITDA break-even, where operating profit before interest, tax, depreciation and amortisation reaches zero; (c) cash break-even, where operating cash flow is zero after working capital and capex. The month differs between them, often by a quarter or more, and quoting the wrong one is how a model loses credibility in a diligence call."}}, {"@type": "Question", "name": "How do I switch scenarios without breaking formulas?", "acceptedAnswer": {"@type": "Answer", "text": "Keep every scenario's assumptions on one assumptions sheet in blocks, give each block a scenario name, and use INDEX/MATCH against a single toggle cell to pull the active values into the working sheets. Never duplicate the model per scenario and never hardcode a value over a formula — a hardcoded cell is how a model silently stops being a model."}}, {"@type": "Question", "name": "Why does my balance sheet not balance?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always one of four things: retained earnings not linked to the P&amp;L, working capital captured in the cash flow but not in the balance sheet, capex and depreciation on different schedules, or a debt draw recorded as income. Build the check cell on day one — assets minus liabilities minus equity — and refuse to trust any output until it reads 0.00 in every month and every scenario."}}]}]}</script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="03089399-7de7-40eb-9dc3-38717d2b6ba4" data-domains="theclosingnote.github.io"></script>
+  <script type="module" src="/store-prices.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -152,16 +153,17 @@ Runway (months)= closing cash at start ÷ average net burn of the last 3 months<
 
 <div class="cta-box">
   <div>
-    <p class="kicker">Template · $29</p>
+    <p class="kicker">Template</p>
     <h3>3-Year Financial Model, Runway &amp; Break-Even</h3>
     <p>36 months of P&amp;L, cash, balance sheet and break-even with Base/Bull/Bear switches — and a balance-sheet check that has to read 0.00.</p>
   </div>
   <div class="actions">
-    <a class="btn btn-primary btn-sm" href="https://theclosingnote.gumroad.com/l/3-year-financial-model?utm_source=landing&utm_medium=site&utm_campaign=next_step_model" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="model">Get it on Gumroad · $29</a>
-    <a class="btn btn-outline btn-sm" href="https://payhip.com/b/EXfBT?utm_source=landing&utm_medium=site&utm_campaign=next_step_model" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="model">Buy on Payhip · $29</a>
+    <a class="btn btn-primary btn-sm" href="https://theclosingnote.gumroad.com/l/3-year-financial-model?utm_source=landing&utm_medium=site&utm_campaign=next_step_model" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="model" data-offer="gumroad">Get it on Gumroad</a>
+    <a class="btn btn-outline btn-sm" href="https://payhip.com/b/EXfBT?utm_source=landing&utm_medium=site&utm_campaign=next_step_model" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="model" data-offer="payhip">Buy on Payhip</a>
   </div>
 </div>
-<p class="note">Need more than one workbook? <a href="https://theclosingnote.gumroad.com/l/all-access-bundle?utm_source=landing&amp;utm_medium=site&amp;utm_campaign=next_step_allaccess" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="allaccess">All-Access: all seven for $79</a> (they are $219 separately).</p>
+<p class="note">Each store sets its own prices. Check local currency, taxes and the final total at checkout.</p>
+<p class="note">Need more than one workbook? <a href="https://theclosingnote.gumroad.com/l/all-access-bundle?utm_source=landing&amp;utm_medium=site&amp;utm_campaign=next_step_allaccess" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="allaccess" data-offer="gumroad">All-Access on Gumroad</a>.</p>
 
         <p>For a single product, <a href="/break-even-calculator/">calculate break-even units</a> before changing the price in your model.</p>
 
@@ -202,13 +204,14 @@ Price      = INDEX(PriceBlock, 1, LookupColumn)</span>
 
 <div class="cta-box">
   <div>
-    <p class="kicker">Template · $65</p>
+    <p class="kicker">Template</p>
     <h3>Finance Bundle: 3-Year Model + Month-End Close Toolkit</h3>
-    <p>The 36-month model and the close pack in one purchase — the plan and the monthly file it has to agree with.</p>
+    <p data-pair-notice="true">Compare the standard Toolkit and 3-Year Model on Gumroad, or view the pair on Payhip.</p>
   </div>
   <div class="actions">
-    <a class="btn btn-primary btn-sm" href="https://theclosingnote.gumroad.com/l/finance-bundle?utm_source=landing&utm_medium=site&utm_campaign=next_step_bundle" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="bundle">Get it on Gumroad · $65</a>
-    <a class="btn btn-outline btn-sm" href="https://payhip.com/b/aSB9X?utm_source=landing&utm_medium=site&utm_campaign=next_step_bundle" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="bundle">Buy on Payhip · $65</a>
+    <a class="btn btn-primary btn-sm" href="https://theclosingnote.gumroad.com/l/us-gaap-sox-toolkit?utm_source=landing&utm_medium=site&utm_campaign=next_step_sox" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="sox" data-offer="gumroad" data-basic="true">Toolkit on Gumroad</a>
+    <a class="btn btn-primary btn-sm" href="https://theclosingnote.gumroad.com/l/3-year-financial-model?utm_source=landing&utm_medium=site&utm_campaign=next_step_model" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="model" data-offer="gumroad">3-Year Model on Gumroad</a>
+    <a class="btn btn-outline btn-sm" href="https://payhip.com/b/aSB9X?utm_source=landing&utm_medium=site&utm_campaign=next_step_bundle" rel="noopener" data-umami-event="premium_product_cta" data-umami-event-product="bundle" data-offer="payhip">Buy on Payhip</a>
   </div>
 </div>
 
