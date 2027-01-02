@@ -4,10 +4,10 @@ Static site for **The Closing Note.** — free finance calculators, Excel templa
 guides for month-end close, financial modeling, lease accounting and hospitality reporting.
 
 - `/` — brand hub: three browser-based calculators (cash runway, break-even, budget variance),
-  ten-product template catalogue with direct Gumroad, Payhip and Etsy links, free starter kit and
+  ten-product template catalogue with direct Gumroad, Payhip and Kmong links, free starter kit and
   guide index.
 - `/premium-templates/` — ten SKUs ($0 → $9 → $19 → $29 → $39 → $49 → $59 → $65 → $129), with
-  per-listing links, storefront buttons for Gumroad, Payhip, Etsy and Kmong, and UTM tags
+  per-listing links, storefront buttons for Gumroad, Payhip and Kmong, and UTM tags
   (`utm_campaign=next_step_<key>`). The All-Access bundle
   leads as the best-value card; the month-end close and global HQ cards carry click-to-play
   walkthrough posters that load nothing from YouTube until the visitor presses play.
