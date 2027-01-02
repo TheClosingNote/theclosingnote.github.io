@@ -1,6 +1,6 @@
 // Approved 2026-12-29. See ops/workspace/status.json t27 and PR #61.
 // USD cents except Kmong (whole KRW). Payhip uses the unchanged listed prices.
-// No cross-store fallback. Etsy shows local prices on its listing.
+// No cross-store fallback.
 export const start = Date.parse('2026-12-28T21:45:00+09:00');
 export const end = Date.parse('2027-01-07T00:00:00+09:00');
 const offers = {
@@ -28,7 +28,6 @@ export function total(store, ids, now) {
 }
 
 export function priceLabel(store, id, now) {
-  if (store === 'etsy') return 'Check local price';
   const value = amount(store, id, now);
   if (value === null) return 'Check current price';
   if (store === 'kmong') return '₩' + value.toLocaleString('en-US');
